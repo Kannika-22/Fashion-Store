@@ -1,0 +1,707 @@
+/* ==========================================
+   HERO SECTION
+========================================== */
+
+.hero{
+
+    margin-top:80px;
+
+    min-height:calc(100vh - 80px);
+
+    display:flex;
+
+    align-items:center;
+
+    background:linear-gradient(135deg,#F8FAFC,#EEF2FF);
+
+}
+
+
+.hero-container{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    gap:60px;
+
+}
+
+
+/* ==========================================
+   HERO CONTENT
+========================================== */
+
+.hero-content{
+
+    flex:1;
+
+}
+
+
+.hero-tag{
+
+    display:inline-block;
+
+    padding:10px 20px;
+
+    background:#E0E7FF;
+
+    color:var(--primary);
+
+    border-radius:50px;
+
+    font-size:14px;
+
+    font-weight:600;
+
+    margin-bottom:25px;
+
+}
+
+
+.hero-content h1{
+
+    font-size:64px;
+
+    line-height:1.2;
+
+    font-weight:700;
+
+    margin-bottom:25px;
+
+}
+
+
+.hero-content h1 span{
+
+    color:var(--primary);
+
+}
+
+
+.hero-content p{
+
+    font-size:18px;
+
+    color:var(--text-light);
+
+    line-height:1.8;
+
+    max-width:550px;
+
+    margin-bottom:40px;
+
+}
+
+
+/* ==========================================
+   BUTTONS
+========================================== */
+
+.hero-buttons{
+
+    display:flex;
+
+    gap:20px;
+
+}
+
+
+.secondary-btn{
+
+    display:inline-flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:14px 34px;
+
+    border:2px solid var(--primary);
+
+    border-radius:50px;
+
+    color:var(--primary);
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+
+.secondary-btn:hover{
+
+    background:var(--primary);
+
+    color:white;
+
+}
+
+
+/* ==========================================
+   HERO IMAGE
+========================================== */
+
+.hero-image{
+
+    flex:1;
+
+    display:flex;
+
+    justify-content:center;
+
+}
+
+
+.hero-image img{
+
+    width:100%;
+
+    max-width:550px;
+
+    animation:float 4s ease-in-out infinite;
+
+}
+
+
+/* ==========================================
+   FLOAT ANIMATION
+========================================== */
+
+@keyframes float{
+
+    0%{
+
+        transform:translateY(0px);
+
+    }
+
+    50%{
+
+        transform:translateY(-12px);
+
+    }
+
+    100%{
+
+        transform:translateY(0px);
+
+    }
+
+}
+
+
+/* ==========================================
+   RESPONSIVE
+========================================== */
+
+@media(max-width:992px){
+
+    .hero-container{
+
+        flex-direction:column-reverse;
+
+        text-align:center;
+
+    }
+
+    .hero-content p{
+
+        margin:auto;
+
+        margin-bottom:35px;
+
+    }
+
+    .hero-buttons{
+
+        justify-content:center;
+
+    }
+
+    .hero-content h1{
+
+        font-size:48px;
+
+    }
+
+}
+
+
+@media(max-width:768px){
+
+    .hero-content h1{
+
+        font-size:38px;
+
+    }
+
+}
+
+/*=========================================
+            CATEGORY SECTION
+=========================================*/
+
+.categories{
+
+    padding:90px 0;
+
+    background:#ffffff;
+
+}
+
+.section-header{
+
+    text-align:center;
+
+    margin-bottom:60px;
+
+}
+
+.category-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+
+    gap:30px;
+
+}
+
+.category-card:hover{
+
+    transform:translateY(-10px);
+
+}
+
+.category-card{
+    background:#fff;
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+    transition:.35s;
+}
+
+.category-image{
+    width:100%;
+    aspect-ratio:16/9;
+    overflow:hidden;
+    background:#f8fafc;
+}
+
+.category-image img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    object-position:center;
+    display:block;
+}
+
+.category-content{
+    padding:20px;
+    text-align:center;
+}
+
+.category-card img{
+
+    width:100%;
+
+    height:100%;
+
+    object-fit:cover;
+
+    object-position:center;
+
+    transition:.4s;
+
+    padding:10px;
+
+}
+
+.category-card:hover img{
+
+    transform:scale(1.08);
+
+}
+
+.category-content{
+
+    padding:25px;
+
+    text-align:center;
+
+}
+
+.category-content h3{
+
+    margin-bottom:10px;
+
+    font-size:24px;
+
+}
+
+.category-content p{
+
+    color:#6b7280;
+
+    margin-bottom:20px;
+
+    line-height:1.6;
+
+}
+
+.category-content a{
+
+    display:inline-block;
+
+    padding:12px 28px;
+
+    border-radius:30px;
+
+    background:var(--primary);
+
+    color:#fff;
+
+    transition:.3s;
+
+}
+
+.category-content a:hover{
+
+    background:var(--secondary);
+
+}
+
+/*=========================================
+            TRENDING PRODUCTS
+=========================================*/
+
+.trending{
+
+    padding:90px 0;
+
+    background:#f8fafc;
+
+}
+
+.product-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+
+    gap:30px;
+
+}
+
+.product-card{
+
+    background:#ffffff;
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+    transition:.35s;
+
+}
+
+.product-card:hover{
+
+    transform:translateY(-10px);
+
+}
+
+.product-image{
+
+    position:relative;
+
+}
+
+.product-image img{
+
+    width:100%;
+
+    height:320px;
+
+    object-fit:cover;
+
+}
+
+.discount-badge{
+
+    position:absolute;
+
+    top:18px;
+
+    left:18px;
+
+    background:#EF4444;
+
+    color:white;
+
+    font-size:15px;
+
+    font-weight:600;
+
+    padding:8px 14px;
+
+    border-radius:50px;
+
+    z-index:20;
+
+}
+
+.wishlist-btn{
+
+    position:absolute;
+
+    top:18px;
+
+    right:18px;
+
+    width:48px;
+
+    height:48px;
+
+    border:none;
+
+    border-radius:50%;
+
+    background:#ffffff;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    box-shadow:0 5px 18px rgba(0,0,0,.15);
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.wishlist-btn:hover{
+
+    background:#EF4444;
+
+    color:white;
+
+}
+
+.product-details{
+
+    padding:20px;
+
+}
+
+.brand{
+
+    color:#64748b;
+
+    margin-bottom:8px;
+
+}
+
+.product-details h3{
+
+    margin-bottom:10px;
+
+    font-size:22px;
+
+}
+
+.rating{
+
+    color:#f59e0b;
+
+    margin-bottom:15px;
+
+}
+
+.price{
+
+    font-size:22px;
+
+    font-weight:700;
+
+    margin-bottom:20px;
+
+}
+
+.price del{
+
+    color:#94a3b8;
+
+    margin-left:10px;
+
+    font-size:16px;
+
+}
+
+.cart-btn{
+
+    width:100%;
+
+    padding:14px;
+
+    border:none;
+
+    background:var(--primary);
+
+    color:#fff;
+
+    border-radius:12px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.cart-btn:hover{
+
+    background:var(--secondary);
+
+}
+
+/*=========================================
+            NEW ARRIVALS
+=========================================*/
+
+.arrivals{
+
+    padding:90px 0;
+
+    background:#ffffff;
+
+}
+
+.new-badge{
+
+    position:absolute;
+
+    top:15px;
+
+    left:15px;
+
+    background:#22c55e;
+
+    color:#ffffff;
+
+    padding:6px 14px;
+
+    border-radius:20px;
+
+    font-size:13px;
+
+    font-weight:600;
+
+}
+
+/*=========================================
+            NEWSLETTER
+=========================================*/
+
+.newsletter{
+
+    padding:90px 0;
+
+    background:linear-gradient(135deg,#4F46E5,#7C3AED);
+
+}
+
+.newsletter-content{
+
+    max-width:800px;
+
+    margin:auto;
+
+    text-align:center;
+
+}
+
+.newsletter-content h2{
+
+    color:#ffffff;
+
+    font-size:42px;
+
+    margin-bottom:20px;
+
+}
+
+.newsletter-content p{
+
+    color:#e5e7eb;
+
+    line-height:1.8;
+
+    margin-bottom:40px;
+
+}
+
+.newsletter-form{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:15px;
+
+    flex-wrap:wrap;
+
+}
+
+.newsletter-form input{
+
+    width:420px;
+
+    max-width:100%;
+
+    padding:18px 25px;
+
+    border:none;
+
+    border-radius:50px;
+
+    font-size:16px;
+
+}
+
+.newsletter-form button{
+
+    padding:18px 35px;
+
+    border:none;
+
+    border-radius:50px;
+
+    background:#ffffff;
+
+    color:var(--primary);
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.newsletter-form button:hover{
+
+    transform:translateY(-2px);
+
+    background:#f1f5f9;
+
+}

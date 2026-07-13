@@ -1,0 +1,133 @@
+/*=========================================
+                ORDERS PAGE
+=========================================*/
+
+.orders-page{
+
+    padding:80px 0;
+
+    background:#f8fafc;
+
+}
+
+.orders-page .section-title{
+
+    text-align:center;
+
+    margin-bottom:40px;
+
+}
+
+.orders-table{
+
+    width:100%;
+
+    border-collapse:collapse;
+
+    background:#ffffff;
+
+    border-radius:15px;
+
+    overflow:hidden;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+}
+
+.orders-table thead{
+
+    background:#4338ca;
+
+    color:#ffffff;
+
+}
+
+.orders-table th{
+
+    padding:18px;
+
+    text-align:center;
+
+}
+
+.orders-table td{
+
+    padding:18px;
+
+    text-align:center;
+
+    border-bottom:1px solid #e5e7eb;
+
+}
+
+.orders-table tbody tr:hover{
+    background:#f8fafc;
+}
+
+.empty-orders{
+
+    background:#ffffff;
+
+    padding:60px;
+
+    border-radius:20px;
+
+    text-align:center;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+}
+
+.empty-orders h3{
+
+    margin-bottom:15px;
+
+    color:#4338ca;
+
+}
+
+.empty-orders p{
+
+    color:#64748b;
+
+    margin-bottom:25px;
+
+}
+
+.primary-btn{
+
+    display:inline-block;
+
+    padding:15px 35px;
+
+    background:#4338ca;
+
+    color:#ffffff;
+
+    text-decoration:none;
+
+    border-radius:10px;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+.primary-btn:hover{
+
+    background:#312e81;
+
+}
+
+@media(max-width:992px){
+
+    .orders-table{
+
+        display:block;
+
+        overflow-x:auto;
+
+    }
+
+}
